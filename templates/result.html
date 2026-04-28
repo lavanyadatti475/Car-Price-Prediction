@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="result-container">
+
+<h1>🚗 Prediction Result</h1>
+
+<div class="price-box">
+💰 ₹ {{ price }} Lakhs
+</div>
+
+<a href="/predict_page">
+<button>🔙 Predict Again</button>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

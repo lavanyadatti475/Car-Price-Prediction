@@ -1,0 +1,174 @@
+/* Background with image */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url('/static/car-bg2.jpg') no-repeat center center/cover;
+    height: 100vh;
+
+    /* Animation */
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+/* Dark overlay */
+.overlay {
+    background: rgba(0,0,0,0.7);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glass card */
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 40px;
+    width: 520px;
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    color: white;
+
+    /* Animation */
+    animation: slideUp 0.9s ease;
+    transition: 0.3s;
+}
+
+/* Floating effect */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Title */
+.card h2 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #ddd;
+}
+
+/* Section headings */
+h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #ffcc70;
+
+    /* Animation */
+    animation: fadeSlide 0.8s ease;
+}
+
+/* Grid layout */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+
+    /* Smooth animation */
+    transition: all 0.3s ease;
+}
+
+/* Input hover */
+input:hover, select:hover {
+    transform: scale(1.02);
+}
+
+/* Input focus */
+input:focus, select:focus {
+    box-shadow: 0 0 8px #ff7e5f;
+    transform: scale(1.03);
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #6c0433, #feb47b);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Button hover */
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+/* Button click */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Result box */
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #00c853;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+
+/* ================= KEYFRAMES ================= */
+
+/* Fade in page */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Slide up card */
+@keyframes slideUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Heading animation */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateX(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

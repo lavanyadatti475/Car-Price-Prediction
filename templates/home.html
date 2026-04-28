@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Price Prediction</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <!-- 🔐 TOP RIGHT NAV -->
+    <div style="position:absolute; top:20px; right:30px;">
+
+        {% if user %}
+            <span style="color:white; margin-right:10px;">
+                👋 {{ user }}
+            </span>
+
+            <a href="/logout">
+                <button>Logout</button>
+            </a>
+
+        {% else %}
+
+            <a href="/login">
+                <button>Login</button>
+            </a>
+
+            <a href="/signup">
+                <button>Signup</button>
+            </a>
+
+        {% endif %}
+
+    </div>
+
+    <div class="content">
+
+        <h1>Car Price Prediction System</h1>
+        <p class="tagline">Predict your car's value instantly using Machine Learning</p>
+
+        <!-- Features -->
+        <div class="features">
+            <div class="feature-box">
+                ⚡ Fast Prediction
+                <p>Get results instantly within seconds</p>
+            </div>
+
+            <div class="feature-box">
+                🎯 Accurate Results
+                <p>Trained using real-world car data</p>
+            </div>
+
+            <div class="feature-box">
+                💻 Easy to Use
+                <p>Simple and user-friendly interface</p>
+            </div>
+        </div>
+
+        <!-- About -->
+        <div class="about">
+            <h3>📊 About Project</h3>
+            <p>
+                This system uses Machine Learning algorithms to predict car prices
+                based on features like age, mileage, engine capacity, and more.
+            </p>
+        </div>
+
+        <!-- 🚀 BUTTON -->
+        {% if user %}
+            <a href="/predict_page">
+                <button style="margin-top:20px;">🚀 Get Started</button>
+            </a>
+        {% else %}
+            <a href="/login">
+                <button style="margin-top:20px;">🔐 Login to Start</button>
+            </a>
+        {% endif %}
+
+    </div>
+
+</div>
+
+</body>
+</html>
